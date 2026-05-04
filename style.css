@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:cursive; 
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #96bdc6;
+}
+.container{
+    max-width: 600px;
+    padding: 20px;
+    background-color: #e0dddd;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+.container h1{
+    text-align: center;
+}
+.display{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px;
+}
+#place{
+    padding: 10px;
+    font-size: 18px;
+    width: 70%;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+button{
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(225, 50, 50);
+    color: aliceblue;
+    font-size: 19px;
+    cursor: pointer;
+    transition: all 0.5 ease-in;
+}
+button:hover{
+    background-color: red;
+}
+
+.weather-data{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.icon img{
+    width: 100px;
+    height: 100px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center center;
+    
+}
+.temp{
+    font-size: 35px;
+}
+.desc{
+    font-size: 20px;
+}
+
+.details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.details>div{
+    font-size: 18px;
+    background-color: #fff;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 10px;
+    min-height: 40px;
+    text-align: center;
+    flex: 1;
+    align-items: center;
+    width: 300px;
+}
